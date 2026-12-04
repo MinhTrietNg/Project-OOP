@@ -6,6 +6,7 @@ import core.NhapLieu;
 import java.time.LocalDate;
 import model.CTHopDong;
 import model.HoaDon;
+import model.PhieuNhap;
 import model.Phong;
 
 public class MenuThongKe {
@@ -68,7 +69,18 @@ public class MenuThongKe {
         double[] thu = new double[4];
         double[] chi = new double[4];
 
-        // TODO(human): cộng dồn vào thu[] và chi[] theo quý
+        for (HoaDon hd : DuLieu.dsHoaDon.getDs()) {
+            LocalDate d = hd.getNgayLapHD();
+            if (hd.daThanhToan() && d.getYear() == nam) {
+                thu[(d.getMonthValue() - 1) / 3] += hd.getTongCong();
+            }
+        }
+        for (PhieuNhap pn : DuLieu.dsPhieuNhap.getDs()) {
+            LocalDate d = pn.getNgayNhap();
+            if (d.getYear() == nam) {
+                chi[(d.getMonthValue() - 1) / 3] += pn.getTongTien();
+            }
+        }
 
         double tongThu = 0;
         double tongChi = 0;

@@ -8,3 +8,23 @@ NCC007|Công ty Bánh kẹo Bình An|120 Trường Chinh, Tân Bình, TP.HCM|028
 NCC008|Công ty Trà Tân Cương|5 Lương Ngọc Quyến, TP. Thái Nguyên|0208385123
 NCC009|Cửa hàng Tạp hóa Thành Đạt|64 Lê Văn Sỹ, Quận 3, TP.HCM|0283933444
 NCC010|Công ty Thương mại Đông Á|9 Cộng Hòa, Tân Bình, TP.HCM|0283812555
+NCC011|Công ty Sữa Đồng Cỏ|88 Nguyễn Văn Linh, Quận 7, TP.HCM|0283777888
+NCC012|Công ty Nước ép Miền Tây|25 Trần Hưng Đạo, Ninh Kiều, Cần Thơ|0292382111
+NCC013|Công ty Trà xanh Bảo Lộc|102 Lê Hồng Phong, Bảo Lộc, Lâm Đồng|0263386222
+NCC014|Công ty Đồ uống Năng Lượng Việt|7 Tân Thuận, Quận 7, TP.HCM|0283872333
+NCC015|Công ty Bánh quy Kim Long|56 Lý Thường Kiệt, Tân Bình, TP.HCM|0283865444
+NCC016|Công ty Socola Bến Tre|19 Đồng Khởi, TP. Bến Tre|0275382555
+NCC017|Công ty Rượu vang Đà Lạt|31 Phan Đình Phùng, Đà Lạt, Lâm Đồng|0263382666
+NCC018|Công ty Chăm sóc răng miệng An Khang|140 Điện Biên Phủ, Bình Thạnh, TP.HCM|0283899777
+NCC019|Công ty Vật dụng khách sạn Hoàng Gia|66 Hoàng Văn Thụ, Phú Nhuận, TP.HCM|0283844888
+NCC020|Công ty Dệt may Phong Phú|48 Tăng Nhơn Phú, Thủ Đức, TP.HCM|0283728999
+NCC021|Công ty Hóa chất tẩy rửa Sạch Xanh|12 Quốc lộ 13, Thuận An, Bình Dương|0274375111
+NCC022|Công ty Giấy Sài Gòn Xanh|90 Hồ Học Lãm, Bình Tân, TP.HCM|0283751222
+NCC023|Công ty Nhựa Tân Tiến|27 Lê Trọng Tấn, Tân Phú, TP.HCM|0283816333
+NCC024|Cơ sở Đậu phộng Tây Ninh|5 Cách Mạng Tháng Tám, TP. Tây Ninh|0276382444
+NCC025|Công ty Mì ăn liền Phương Đông|73 Kha Vạn Cân, Thủ Đức, TP.HCM|0283896555
+NCC026|Công ty Kẹo Hải Châu|15 Mạc Thị Bưởi, Hai Bà Trưng, Hà Nội|0243862666
+NCC027|Siêu thị sỉ Minh Long|201 Phạm Văn Đồng, Gò Vấp, TP.HCM|0283588777
+NCC028|Công ty Thương mại Nam Phương|38 Nguyễn Thị Minh Khai, Quận 3, TP.HCM|0283930888
+NCC029|Công ty Phân phối Thuận Phát|11 Trường Sơn, Tân Bình, TP.HCM|0283848999
+NCC030|Đại lý Tổng hợp Hưng Thịnh|59 Âu Cơ, Tân Phú, TP.HCM|0283861000

@@ -1,10 +1,30 @@
-HH001|Nước suối|4500|190
-HH002|Bia lon|12000|174
+HH001|Nước suối|4500|186
+HH002|Bia lon|12000|168
 HH003|Mì ly|7500|5
 HH004|Khăn giấy|2000|260
-HH005|Nước ngọt lon|7200|168
-HH006|Snack khoai tây|9000|80
-HH007|Cà phê gói|2900|149
+HH005|Nước ngọt lon|7200|163
+HH006|Snack khoai tây|9000|78
+HH007|Cà phê gói|2900|148
 HH008|Dầu gội gói|1500|300
 HH009|Xà phòng tắm|2500|240
 HH010|Trà túi lọc|1200|400
+HH011|Nước cam ép chai|9000|55
+HH012|Sữa tươi hộp|6500|92
+HH013|Trà xanh chai|7000|70
+HH014|Nước tăng lực lon|9500|44
+HH015|Bánh quy hộp|14000|38
+HH016|Kẹo cao su|3500|100
+HH017|Socola thanh|16000|47
+HH018|Rượu vang chai|220000|11
+HH019|Bàn chải đánh răng|4000|198
+HH020|Kem đánh răng tuýp|9000|100
+HH021|Dao cạo râu|6000|100
+HH022|Lược nhựa|2000|150
+HH023|Dép đi trong phòng|12000|118
+HH024|Khăn tắm|45000|60
+HH025|Nước lau sàn|28000|30
+HH026|Giấy vệ sinh cuộn|3200|300
+HH027|Túi rác cuộn|11000|80
+HH028|Nước giặt can|95000|20
+HH029|Đậu phộng rang gói|7000|77
+HH030|Mì gói|3800|120

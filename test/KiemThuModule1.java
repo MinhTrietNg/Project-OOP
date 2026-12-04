@@ -2,6 +2,10 @@
 import app.DuLieu;
 import danhsach.DSKhachHang;
 import danhsach.DSPhong;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.time.LocalDate;
 import model.CTHopDong;
 import model.HDThuePhong;
@@ -14,8 +18,25 @@ import model.PhongThuong;
 // kiểm thử tự động các hàm có tham số của module 1 (không cần gõ phím)
 // chạy: javac -encoding UTF-8 -d out (Get-ChildItem -Recurse src, test -Filter *.java).FullName
 //       java -cp out KiemThuModule1
-// lưu ý: có ghi data/phong.txt và data/khachhang.txt, sao lưu trước nếu đang có dữ liệu thật
+// có ghi thử data/phong.txt và data/khachhang.txt, nhưng chạy xong sẽ tự trả 2 file về như cũ
 public class KiemThuModule1 {
+
+    private static final String FILE_PHONG = "data/phong.txt";
+    private static final String FILE_KHACH = "data/khachhang.txt";
+
+    private static byte[] giuLai(String duongDan) throws IOException {
+        Path f = Paths.get(duongDan);
+        return Files.exists(f) ? Files.readAllBytes(f) : null;
+    }
+
+    private static void traLai(String duongDan, byte[] cu) throws IOException {
+        Path f = Paths.get(duongDan);
+        if (cu == null) {
+            Files.deleteIfExists(f);
+        } else {
+            Files.write(f, cu);
+        }
+    }
 
     private static int dat = 0;
     private static int truot = 0;
@@ -30,7 +51,10 @@ public class KiemThuModule1 {
         }
     }
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws IOException {
+        byte[] phongCu = giuLai(FILE_PHONG);
+        byte[] khachCu = giuLai(FILE_KHACH);
+
         DSPhong dsP = DuLieu.dsPhong;
         DSKhachHang dsKH = DuLieu.dsKhachHang;
 
@@ -110,6 +134,9 @@ public class KiemThuModule1 {
         kiemTra("không xóa khách đã đứng tên hợp đồng", dsKH.timTheoMa("KH001") != null);
         dsKH.xoa("KH003");
         kiemTra("xóa khách chưa dùng", dsKH.timTheoMa("KH003") == null && dsKH.getN() == 1);
+
+        traLai(FILE_PHONG, phongCu);
+        traLai(FILE_KHACH, khachCu);
 
         System.out.println();
         System.out.println("Kết quả: " + dat + " đạt, " + truot + " trượt");

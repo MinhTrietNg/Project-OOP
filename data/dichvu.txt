@@ -8,3 +8,23 @@ DV007|Cà phê|25000|HH007
 DV008|Đưa đón sân bay|250000|
 DV009|Thuê xe máy|150000|
 DV010|Xông hơi|200000|
+DV011|Nước cam ép|25000|HH011
+DV012|Sữa tươi|15000|HH012
+DV013|Trà xanh|18000|HH013
+DV014|Nước tăng lực|25000|HH014
+DV015|Bánh quy|30000|HH015
+DV016|Kẹo cao su|10000|HH016
+DV017|Socola|35000|HH017
+DV018|Rượu vang|450000|HH018
+DV019|Bộ bàn chải|15000|HH019
+DV020|Dao cạo râu|20000|HH021
+DV021|Dép mang về|40000|HH023
+DV022|Đậu phộng rang|20000|HH029
+DV023|Mì gói nấu|30000|HH030
+DV024|Ăn sáng buffet|120000|
+DV025|Massage|300000|
+DV026|Thuê xe đạp|80000|
+DV027|Giữ hành lý|30000|
+DV028|Đặt tour tham quan|500000|
+DV029|Trông trẻ theo giờ|100000|
+DV030|Phòng họp theo giờ|400000|
